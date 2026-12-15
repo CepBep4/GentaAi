@@ -1,0 +1,35 @@
+{
+  "instance_id": "genta-1",
+  "name": "genta-1",
+  "http_port": 8007,
+  "public_url": "http://127.0.0.1:8007",
+  "postgres": {
+    "host": "127.0.0.1",
+    "port": 5432,
+    "database": "nast3",
+    "user": "nast3",
+    "password": ""
+  },
+  "ollama": {
+    "url": "http://127.0.0.1:11434",
+    "model": "gemma4:31b",
+    "timeout_s": 300,
+    "max_retries": 2
+  },
+  "agent": {
+    "max_steps": 10,
+    "supervisor_max_steps": 8,
+    "supervisor_section_max_steps": 4,
+    "researcher_max_steps": 20,
+    "researcher_steps_per_task": 4,
+    "sql_row_limit": 200,
+    "sql_timeout_ms": 15000
+  },
+  "allowed_tables": [
+    "calls",
+    "mvr_call_metrics",
+    "analytics_reports",
+    "analytics_report_blocks",
+    "analytics_report_sheets"
+  ]
+}
